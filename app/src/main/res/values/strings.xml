@@ -1967,4 +1967,8 @@
   <string name="media_creation_page_add_reference_image">Add reference image</string>
   <string name="setting_provider_page_remove_provider_override">Remove provider override</string>
   <string name="error_card_copy_message">Copy error message</string>
+  <string name="assistant_page_local_tools_curl_title">Curl / HTTP request</string>
+  <string name="assistant_page_local_tools_curl_desc">Send HTTP requests (GET/POST/PUT/PATCH/DELETE) with headers, JSON body or form.</string>
+  <string name="workspace_page_multi_tools_title">Multi-workspace tools</string>
+  <string name="workspace_page_multi_tools_desc">Operate several workspaces in one conversation.</string>
 </resources>
