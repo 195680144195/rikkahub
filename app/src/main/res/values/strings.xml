@@ -1936,4 +1936,8 @@
   <string name="setting_display_page_chat_scroll_mode_desc">Keep your message at the top, or scroll along with the reply</string>
   <string name="setting_display_page_chat_scroll_mode_pin">Pin my message</string>
   <string name="setting_display_page_chat_scroll_mode_follow">Follow reply</string>
+  <string name="assistant_page_local_tools_curl_title">Curl / HTTP request</string>
+  <string name="assistant_page_local_tools_curl_desc">Send HTTP requests (GET/POST/PUT/PATCH/DELETE) with headers, JSON body or form.</string>
+  <string name="workspace_page_multi_tools_title">Multi-workspace tools</string>
+  <string name="workspace_page_multi_tools_desc">Operate several workspaces in one conversation.</string>
 </resources>

@@ -1938,4 +1938,8 @@ mDNS 地址：使用 .local 主机名，同一网络中的其他设备可通过�
   <string name="setting_display_page_chat_scroll_mode_desc">将你的消息固定在顶部，或跟随回复一起滚动</string>
   <string name="setting_display_page_chat_scroll_mode_pin">置顶我的消息</string>
   <string name="setting_display_page_chat_scroll_mode_follow">跟随回复</string>
+  <string name="assistant_page_local_tools_curl_title">Curl / HTTP 请求</string>
+  <string name="assistant_page_local_tools_curl_desc">发送 HTTP 请求（GET/POST/PUT/PATCH/DELETE），支持请求头、JSON body 与表单。</string>
+  <string name="workspace_page_multi_tools_title">多工作区工具</string>
+  <string name="workspace_page_multi_tools_desc">允许一次对话同时操作多个工作区。</string>
 </resources>
